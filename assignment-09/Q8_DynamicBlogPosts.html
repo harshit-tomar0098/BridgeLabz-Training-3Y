@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Blog Posts</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 25px; }
+    .post { padding: 14px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px; }
+    .featured { background: #fff4cc; border: 2px solid #e2ae27; }
+    .tag { display: inline-block; padding: 4px 8px; margin: 4px; background: #e2edff; border-radius: 12px; }
+    button { margin: 4px; padding: 8px 12px; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q8_DynamicBlogPosts.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Blog Admin Panel</h1>
+    <button id="addPost">Add New Post</button>
+    <button id="prependPost">Prepend Featured Post</button>
+    <button id="removePost">Remove Last Post</button>
+    <button id="addTags">Add Tags to Posts</button>
+    <section id="posts">
+      <article class="post"><h2>Learning jQuery</h2><p>jQuery makes DOM manipulation easier.</p></article>
+      <article class="post"><h2>Web Design Basics</h2><p>Good design improves user experience.</p></article>
+      <article class="post"><h2>JavaScript Tips</h2><p>Practice JavaScript every day.</p></article>
+      <article class="post"><h2>Technology Trends</h2><p>Technology changes how people work.</p></article>
+      <article class="post"><h2>Study Productivity</h2><p>Small habits improve learning.</p></article>
+    </section>
+  </main>
+</body>
+</html>

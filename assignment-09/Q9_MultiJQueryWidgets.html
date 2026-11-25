@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multiple jQuery Versions</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 25px; }
+    .widget { display: inline-block; padding: 20px; margin: 8px; background: #edf2f8; border-radius: 8px; }
+    .widget.active { background: #d7f3dc; outline: 2px solid #399653; }
+    #carousel { padding: 20px; background: #fff0c2; max-width: 420px; }
+    #modal { display: none; position: fixed; inset: 25% 15%; padding: 25px; background: white; border: 2px solid #333; box-shadow: 0 0 0 100vmax #0007; }
+    .tooltip { cursor: help; text-decoration: underline dotted; }
+  </style>
+  <!-- Version 1 is saved as jq1 before loading version 2. -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+    var jq1 = jQuery.noConflict(true);
+  </script>
+  <!-- Version 2 is saved as jq2 and also releases the global jQuery name. -->
+  <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+  <script>
+    var jq2 = jQuery.noConflict(true);
+  </script>
+  <script src="Q9_MultiJQueryWidgets.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Dashboard Widgets</h1>
+    <section id="carousel">Carousel slide 1: Welcome to the dashboard</section>
+    <section>
+      <div class="widget" title="Summary information">Summary Widget</div>
+      <div class="widget" title="Recent activity information">Activity Widget</div>
+      <div class="widget" title="Account information">Account Widget</div>
+    </section>
+    <button id="notify">Show Notification</button>
+    <div id="modal" role="dialog" aria-modal="true">
+      <h2>Notification</h2><p>You have a new dashboard update.</p>
+      <button id="closeModal">Close</button>
+    </div>
+    <p>Both versions are available as <strong>jq1</strong> and <strong>jq2</strong>.</p>
+  </main>
+</body>
+</html>

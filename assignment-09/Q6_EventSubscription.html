@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Subscription Panel</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 25px; }
+    li { margin: 9px 0; }
+    .status { color: green; font-weight: bold; min-height: 24px; }
+    button { margin-left: 8px; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q6_EventSubscription.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Notification Subscriptions</h1>
+    <ul id="topics">
+      <li><span>Product Updates</span> <button class="subscribe">Subscribe</button><button class="unsubscribe">Unsubscribe</button></li>
+      <li><span>Weekly Newsletter</span> <button class="subscribe">Subscribe</button><button class="unsubscribe">Unsubscribe</button></li>
+      <li><span>New Courses</span> <button class="subscribe">Subscribe</button><button class="unsubscribe">Unsubscribe</button></li>
+      <li><span>Event Alerts</span> <button class="subscribe">Subscribe</button><button class="unsubscribe">Unsubscribe</button></li>
+      <li><span>Special Offers</span> <button class="subscribe">Subscribe</button><button class="unsubscribe">Unsubscribe</button></li>
+    </ul>
+    <label>New topic: <input id="newTopic" type="text" placeholder="Enter topic"></label>
+    <button id="addTopic">Add Topic</button>
+    <p id="status" class="status" role="status"></p>
+  </main>
+</body>
+</html>

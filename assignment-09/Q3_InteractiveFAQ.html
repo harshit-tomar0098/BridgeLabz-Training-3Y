@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive FAQ</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 25px; }
+    .faq-item { border-bottom: 1px solid #ddd; padding: 12px; max-width: 700px; }
+    .question { cursor: pointer; color: #244f85; }
+    .answer { display: none; padding: 8px; background: #f5f5f5; }
+    input { padding: 8px; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q3_InteractiveFAQ.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Frequently Asked Questions</h1>
+    <section class="faq-item"><h2 class="question">1. How do I create an account?</h2><div class="answer"><p>Click Sign Up and complete the registration form.</p><label>Ask a follow-up: <input type="text" placeholder="Type here"></label></div></section>
+    <section class="faq-item"><h2 class="question">2. Is registration free?</h2><div class="answer"><p>Yes, creating a basic account is free.</p></div></section>
+    <section class="faq-item"><h2 class="question">3. Can I reset my password?</h2><div class="answer"><p>Use the Forgot Password link on the login page.</p></div></section>
+    <section class="faq-item"><h2 class="question">4. How can I contact support?</h2><div class="answer"><p>Send a message through the Contact Us page.</p></div></section>
+    <section class="faq-item"><h2 class="question">5. Can I update my profile?</h2><div class="answer"><p>Yes, edit your details from Account Settings.</p></div></section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special Offer Banners</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 25px; }
+    .banner { padding: 18px; margin: 10px 0; color: #17324d; background: #dceeff; border-radius: 8px; }
+    .banner:nth-child(even) { background: #e5f5df; }
+    button { margin: 4px; padding: 8px 12px; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q4_SpecialOfferBanner.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Special Offers</h1>
+    <section id="banners">
+      <div class="banner">Offer 1: 20% off on books</div>
+      <div class="banner">Offer 2: Free delivery today</div>
+      <div class="banner">Offer 3: Buy one, get one</div>
+      <div class="banner">Offer 4: Student discount</div>
+      <div class="banner">Offer 5: Weekend sale</div>
+    </section>
+    <button id="hide">Hide First</button><button id="show">Show All</button>
+    <button id="slideUp">Slide Up</button><button id="slideDown">Slide Down</button>
+    <button id="fadeOut">Fade Out</button><button id="fadeIn">Fade In</button>
+  </main>
+</body>
+</html>

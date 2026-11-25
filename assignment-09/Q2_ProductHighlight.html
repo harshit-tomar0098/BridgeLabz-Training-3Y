@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Highlight</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 25px; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+    .product { border: 1px solid #ccc; border-radius: 10px; padding: 15px; cursor: pointer; }
+    .product.highlight { background: #fff3c4; border: 2px solid #e0a800; }
+    .product[data-discount] { border-top: 5px solid #28a745; }
+    .details { display: none; color: #555; }
+    .favorite { border: 0; background: transparent; font-size: 22px; cursor: pointer; }
+    .favorite.selected { color: red; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q2_ProductHighlight.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Our Products</h1>
+    <section class="products" aria-label="Product list">
+      <article class="product" data-stock="in">
+        <h2>Headphones</h2><p>Price: ₹1,499</p>
+        <p class="details">Wireless, noise-isolating headphones.</p>
+        <button class="favorite" aria-label="Favorite headphones">♡</button>
+      </article>
+      <article class="product" data-discount="20" data-stock="in">
+        <h2>Smart Watch</h2><p>Price: ₹2,499 (20% off)</p>
+        <p class="details">Fitness tracking and notifications.</p>
+        <button class="favorite" aria-label="Favorite smartwatch">♡</button>
+      </article>
+      <article class="product" data-stock="out">
+        <h2>Bluetooth Speaker</h2><p>Price: ₹999</p>
+        <p class="details">Portable speaker with rich sound.</p>
+        <button class="favorite" aria-label="Favorite speaker">♡</button>
+      </article>
+      <article class="product" data-discount="10" data-stock="in">
+        <h2>Keyboard</h2><p>Price: ₹799 (10% off)</p>
+        <p class="details">Compact keyboard for everyday use.</p>
+        <button class="favorite" aria-label="Favorite keyboard">♡</button>
+      </article>
+      <article class="product" data-stock="in">
+        <h2>Mouse</h2><p>Price: ₹499</p>
+        <p class="details">Ergonomic wireless mouse.</p>
+        <button class="favorite" aria-label="Favorite mouse">♡</button>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

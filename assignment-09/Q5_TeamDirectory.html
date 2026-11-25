@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Members Directory</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 25px; }
+    .department { border: 1px solid #ddd; padding: 12px; margin: 12px 0; }
+    .employee { display: inline-block; vertical-align: top; margin: 8px; padding: 12px; background: #f1f4f8; border-radius: 8px; }
+    .employee.manager { cursor: pointer; font-weight: bold; }
+    .employee.report { border-left: 4px solid #4b83c3; }
+    .employee.selected, .employee.sibling-highlight { background: #ffedaa; }
+    .contact { display: none; font-size: 13px; margin: 4px 8px; }
+  </style>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q5_TeamDirectory.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Company Team Directory</h1>
+    <button id="randomEmployee">Select Random Employee</button>
+    <button id="collapseTeam">Collapse / Expand Team</button>
+    <section class="department" data-department="Engineering">
+      <h2 class="department-title">Engineering Department</h2>
+      <div class="team">
+        <article class="employee manager" data-manager="alex"><strong>Alex (Manager)</strong></article><p class="contact">Email: alex@example.com</p>
+        <article class="employee report" data-report-to="alex">Mia</article><p class="contact">Email: mia@example.com</p>
+        <article class="employee report" data-report-to="alex">Noah</article><p class="contact">Email: noah@example.com</p>
+      </div>
+    </section>
+    <section class="department" data-department="Design">
+      <h2 class="department-title">Design Department</h2>
+      <div class="team">
+        <article class="employee manager" data-manager="sara"><strong>Sara (Manager)</strong></article><p class="contact">Email: sara@example.com</p>
+        <article class="employee report" data-report-to="sara">Ava</article><p class="contact">Email: ava@example.com</p>
+        <article class="employee report" data-report-to="sara">Liam</article><p class="contact">Email: liam@example.com</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
