@@ -1,0 +1,11 @@
+{
+  "name": "assignment-10-ajax-practice",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node server.cjs" },
+  "dependencies": {
+    "axios": "1.13.5",
+    "jquery": "3.7.1",
+    "json-server": "0.17.4"
+  }
+}

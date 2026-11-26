@@ -1,0 +1,131 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "price": 1499,
+      "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHAAAABwCAIAAABJgmMcAAACRUlEQVR42u3dy03DQBCA4XjkDpCogEJQkBAdwYEjB+gIIRFRSBoAiRrgFiHHbNZmXrv8c8oBjXc+zXrteB2G/fvXhtALgQBQQAElAAUUUAJQQAElAAUUUEAJQAEFlAAUUECJEzGmHdnN9rr8B8+7l4TDHrI99TzpmFw2C+gKx5yy8aAqlHlYpTNNo5wNdKhD2SGtKr1qRrWq9KoZZeo95RdVWJizWnnaBq1UWFS/Rc42QGsqX122afKMoD73kRnuVqUbzZo8DmtU/LdNul0Tfvcpse1pUX85p3WTSmea4abSx0zPM/clpD19qtW6L2hsUeospNf2jGpSOrRxUP+1wvmI4jzfU4XFOKXv9vQ/LudQQP8baCsnUKPR+nVo7PdAbkcf/XvBWdZ5xoxRs8yBtYfHyPU1WFcbNRLNZ0r1I7vcXh0+393f6lI+PjwdPr/tXp1PsgGXTT81J/Xrah4fq6UpX9mesxVqmc7mqTTVmvgS2Ju6poUMnn3KnRKggAJKAAoooASggAJKAAoooIASgAIKKAEooIASgPYMWth28PftDoUM9dsd2uvQ2dq0No/M5vHU1ASt38oyqVB3K84km/9WnJi9Tepl5BmJ5pRfOqaol2dNRyJRleR5eVZ3JFY/kZHk1UT/kQz8Tzou7AEFlFgdwT8Z/Pmxt0h7dn4RVZH5omRElpZbHzShoKevJmhzlBasOqBNU+qyssonPocy5VmUci9KXDZtwr8c4cKeYJUHFFACUEABBZQAFFBACUABBZT4Pb4BZBgXGlFX3wcAAAAASUVORK5CYII="
+    },
+    {
+      "id": 2,
+      "name": "Classic Backpack",
+      "price": 999,
+      "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHAAAABwCAIAAABJgmMcAAAB8ElEQVR42u3cPU4CQRjGcXndO2hj4QG8hVewMRyAQhobEq01sbGRwgMQG6/gLezFhEY6L0BiYWd0MsR5v5j/U5IN8+yPGQZY3dH759seaReBAFBAASWAAgooARRQQAmggAIKKAEUUEAJoAEyhG12Op6WD3hZPDBDm2lWHgPodlIBTSWvZkzTUajLyD90Cu+S9Uey5KuMYu5IfGwCFNDe4rApnV3fWg73fHO1m6DGjl6y0ommWQfpRNOsifSjadNHutI0aCW9aWp3kw41VRvywR7QDkHjr3e9nsxQQAEFlAAKKKAEUEABJYACCiigBFBAASWARojbf4GcHB9qD/G6/Ohlhhpomo3iD2p5nvamssOaLiOyKQHKLl/I5fhc42nvF0/MUGZo8qnEDAUUUAIooIASQAEFlAAKKKAEUEABBVQ39tfKjUdUAS3fLsXyDMtjadzWxWfJ25i6/OWI2yUQl7NN/B5qfPupOA0lXePg3SRp77CtJHX7gH3UQderzXwyC6I5n8zWq43qEO1vJvhX44vHO3fNXx8/ONoPClr54hvLVq6PVqxtQLXXkVn+z8qPIyG/KX2/sKnnaaslPzTvlI617aY0aPcL6NtWUB10q/ZK3KpkzqBhzzzrN6XeAiiggAJKAAUUUAIooIASQAHNlS8uOpE5NJQptgAAAABJRU5ErkJggg=="
+    },
+    {
+      "id": 3,
+      "name": "Spiral Notebook",
+      "price": 199,
+      "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHAAAABwCAIAAABJgmMcAAABuklEQVR42u3dLU4DQRgG4O1mwwU4BDg0FwCPqYKkHgwn6AlqwDcBtQaHoBdAI0jgAjg8QSFICGnTJoT53T6vIojO9OFrZ96KMvp4e24kXFoEQIECFaBAgQpQoEAFKFCgQAUoUKACtIB0aZbpLy7Lec7jq1ndE1qUZuz9tNumGXtX7RZqRt2bQ6nOQ2k1Z7fzZGvdnE4Gfm1KqZl4uXbwmokX9R4KFChQAQrUxf5vORmvLXb98aRpmvuHuQmVfBN618+aNR9AZLnYD7/LL+X1cRHw0fYOj7zkTWjQZJwpEwoUqADVlDQl0ZQ0JU1JNCUTChSoANWUNCXRlNxDNSXRlEwoUAEKVFPSlERTcg/VlERTcig55QUoUIeSpmRCNSX3UE1JNCWHknuoAAUKVEoBTflNdOkXzTOhiU1TLpftHpplTr2HAgUa9dGjfh93mXsbBf/Ps0/vO0u/eZmel6a5P73++flg97NQ0FXKMk1/awZnDQO6gbKu/J/VoVTkPfT7D1v1nIZ6yXfB91Qda9hDqYu9vwJ9wwqmrp6bdx+JOypZoV0++zNXPYECFaBAgQpQoEAFKFCgAjR8vgDvi45p69OBPwAAAABJRU5ErkJggg=="
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "name": "Ananya Sharma",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Rohan Verma",
+      "status": "inactive"
+    },
+    {
+      "id": 3,
+      "name": "Meera Singh",
+      "status": "active"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Update project notes",
+      "priority": "low",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Review pull request",
+      "priority": "medium",
+      "completed": true
+    },
+    {
+      "id": 3,
+      "title": "Submit assignment",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": 4,
+      "title": "Organize bookmarks",
+      "priority": "low",
+      "completed": true
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Demo Student",
+      "email": "student@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Demo Admin",
+      "email": "admin@example.com"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "productId": 1
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "productId": 2
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "productId": 3
+    }
+  ],
+  "timetable": [
+    {
+      "id": 1,
+      "day": "Monday",
+      "subject": "Web Development",
+      "faculty": "Prof. Sharma",
+      "time": "09:00–10:00"
+    },
+    {
+      "id": 2,
+      "day": "Monday",
+      "subject": "Database Systems",
+      "faculty": "Prof. Gupta",
+      "time": "11:00–12:00"
+    },
+    {
+      "id": 3,
+      "day": "Tuesday",
+      "subject": "Data Structures",
+      "faculty": "Prof. Singh",
+      "time": "10:00–11:00"
+    },
+    {
+      "id": 4,
+      "day": "Wednesday",
+      "subject": "Computer Networks",
+      "faculty": "Prof. Verma",
+      "time": "13:00–14:00"
+    },
+    {
+      "id": 5,
+      "day": "Thursday",
+      "subject": "Machine Learning",
+      "faculty": "Prof. Rao",
+      "time": "11:00–12:00"
+    }
+  ]
+}

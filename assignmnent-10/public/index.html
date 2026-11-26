@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assignment 10 | AJAX and API Practice</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f1f4f8; color: #122037; font: 1rem/1.5 system-ui, sans-serif; }
+    main { max-width: 1100px; margin: auto; padding: 32px 20px; }
+    h1 { margin: 0 0 20px; font-size: clamp(1.7rem, 4vw, 2.5rem); }
+    h2 { margin: 0 0 14px; font-size: 1.2rem; }
+    .exercises { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 370px), 1fr)); gap: 16px; }
+    section { min-width: 0; padding: 20px; background: white; border: 1px solid #dce4ed; border-radius: 12px; }
+    input, select, button { font: inherit; }
+    input:not([type="checkbox"]), select {
+      width: 100%; margin: 4px 0 12px; padding: 8px 10px; color: inherit;
+      border: 1px solid #8795a8; border-radius: 6px; background: white;
+    }
+    button { padding: 7px 13px; border: 0; border-radius: 6px; background: #174985; color: white; cursor: pointer; }
+    button[aria-checked="false"] { background: #526177; }
+    button:disabled { opacity: .65; cursor: wait; }
+    input[type="checkbox"] { accent-color: #174985; }
+    :focus-visible { outline: 3px solid #2065ba; outline-offset: 2px; }
+    .message { margin: 0 0 8px; color: #43536a; }
+    .message:empty { display: none; }
+    .message.error { color: #a02020; }
+    .message.success { color: #146239; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    li { padding: 9px 0; border-bottom: 1px solid #e4eaf1; }
+    li:last-child { border-bottom: 0; }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .product { display: flex; align-items: center; gap: 12px; }
+    .product img { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; }
+    .product strong, .product span { display: block; }
+    .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0; }
+    .stats div { background: #edf3fa; padding: 9px; border-radius: 8px; }
+    .stats dt { font-size: .85rem; }
+    .stats dd { margin: 4px 0 0; font-size: 1.45rem; font-weight: 700; }
+    .skeleton { display: inline-block; width: 2em; height: .8em; border-radius: 4px; background: #a6bdd7; animation: pulse 1.2s infinite alternate; }
+    @keyframes pulse { to { opacity: .45; } }
+    @media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
+    .priority { color: #43536a; font-size: .9rem; text-transform: capitalize; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 7px 5px; text-align: left; border-bottom: 1px solid #e4eaf1; }
+  </style>
+  <script src="/vendor/jquery.js" defer></script>
+  <script src="/vendor/axios.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Assignment 10 · AJAX and API Practice</h1>
+  <div class="exercises">
+    <section>
+      <h2>Q1. Live Product Search</h2>
+      <label for="product-query">Search products</label>
+      <input id="product-query" type="search" placeholder="Try headphones" autocomplete="off">
+      <p id="product-message" class="message" role="status"></p>
+      <ul id="products"></ul>
+    </section>
+    <section>
+      <h2>Q2. Employee Status Dashboard</h2>
+      <p id="employee-message" class="message" role="status"></p>
+      <ul id="employees"></ul>
+    </section>
+    <section>
+      <h2>Q3. Task Manager</h2>
+      <label for="task-filter">Filter tasks</label>
+      <select id="task-filter">
+        <option value="">All tasks</option>
+        <option value="low">Low Priority</option>
+        <option value="medium">Medium Priority</option>
+        <option value="high">High Priority</option>
+        <option value="completed">Completed</option>
+      </select>
+      <p id="task-message" class="message" role="status"></p>
+      <ul id="tasks"></ul>
+    </section>
+    <section>
+      <h2>Q4. Multi-API Dashboard</h2>
+      <p id="dashboard-message" class="message" role="status">Loading totals…</p>
+      <dl id="stats" class="stats" aria-busy="true">
+        <div><dt>Total users</dt><dd id="users-total"><span class="skeleton" aria-hidden="true"></span></dd></div>
+        <div><dt>Total orders</dt><dd id="orders-total"><span class="skeleton" aria-hidden="true"></span></dd></div>
+        <div><dt>Total products</dt><dd id="products-total"><span class="skeleton" aria-hidden="true"></span></dd></div>
+      </dl>
+    </section>
+    <section>
+      <h2>Q5. College Timetable</h2>
+      <label for="day">Weekday</label>
+      <select id="day">
+        <option>Monday</option><option>Tuesday</option><option>Wednesday</option>
+        <option>Thursday</option><option>Friday</option>
+      </select>
+      <p id="timetable-message" class="message" role="status"></p>
+      <table id="timetable-table" hidden>
+        <thead><tr><th scope="col">Subject</th><th scope="col">Faculty</th><th scope="col">Time</th></tr></thead>
+        <tbody id="timetable"></tbody>
+      </table>
+    </section>
+    <section>
+      <h2>Q6. User Registration</h2>
+      <form id="registration">
+        <label for="name">Name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <button type="submit">Register</button>
+      </form>
+      <p id="registration-message" class="message" role="status"></p>
+    </section>
+  </div>
+</main>
+</body>
+</html>
